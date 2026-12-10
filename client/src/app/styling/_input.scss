@@ -1,0 +1,38 @@
+input {
+  background: linear-gradient( 113deg, #f0e2d2 0%, #eadac8 80%);
+  color: #6f655d;
+  font-family: 'Nunito', system-ui, sans-serif;
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 13px 30px;
+  box-shadow: inset 4px 4px 6px #b48a65, inset -3px -3px 4px #ffeeda;
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.icon-input {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+
+  &__icon {
+    position: absolute;
+    padding-top: 4px;
+    left: 22px;
+  }
+
+  &__input {
+    padding-left: 50px;
+    width: 100%;
+
+    &--code {
+      letter-spacing: 0.08em;
+      font-weight: 800;
+    }
+  }
+}

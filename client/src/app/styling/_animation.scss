@@ -1,0 +1,12 @@
+@keyframes enter-left {
+  from { opacity: 0; transform: perspective(1000px) translateX(-80px) rotateY(14deg); }
+  to   { opacity: 1; transform: perspective(1000px) translateX(0) rotateY(0deg); }
+}
+
+@keyframes exit-right {
+  from { opacity: 1; transform: perspective(1000px) translateX(0) rotateY(0deg); }
+  to   { opacity: 0; transform: perspective(1000px) translateX(80px) rotateY(-14deg); }
+}
+
+.anim-enter-left { animation: enter-left var(--t-slow) var(--ease-spring) forwards; }
+.anim-exit-right { animation: exit-right var(--t-mid) var(--ease-out) forwards; }

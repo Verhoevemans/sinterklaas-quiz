@@ -1,0 +1,394 @@
+<!-- ══════ SCENE ══════ -->
+<div class="scene-preview">
+  <img class="scene-bg" src="bg-sinterklaas.webp" alt="" aria-hidden="true">
+  <span class="scene-preview__label">The Stage</span>
+  <div class="modal">
+    <div class="modal__content">
+      <h1>Welkom terug!</h1>
+      <p>Log in om verder te gaan</p>
+      <div class="icon-input">
+        <span class="icon-input__icon">
+          <svg lucideUser class="lucide" [size]="20" [strokeWidth]="2.75" />
+        </span>
+        <input class="icon-input__input" type="text" placeholder="E-mailadres">
+      </div>
+      <div class="icon-input">
+        <span class="icon-input__icon">
+          <svg lucideLock class="lucide" [size]="20" [strokeWidth]="2.75" />
+        </span>
+        <input class="icon-input__input" type="text" placeholder="Wachtwoord">
+      </div>
+      <button class="btn btn-primary btn-md">Inloggen</button>
+      <button class="btn btn-secondary btn-md">Account aanmaken</button>
+    </div>
+    <div class="modal__shadow"></div>
+  </div>
+</div>
+
+<!-- ══════ CATALOG ══════ -->
+<div class="catalog">
+
+  <!-- Colors -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Kleurpalet</h2><span class="cat">Foundation</span></div>
+    <div class="swatches">
+      <div class="swatch"><div class="swatch-block" style="background:#2E4A47"></div><span class="swatch-name">Groen 900</span><span class="swatch-hex">#2E4A47</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#3D6460"></div><span class="swatch-name">Groen 800</span><span class="swatch-hex">#3D6460</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#5C7066"></div><span class="swatch-name">Groen 600</span><span class="swatch-hex">#5C7066</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:linear-gradient(145deg,#FAF6EE,#E9DDCA); outline:1px solid rgba(0,0,0,0.06)"></div><span class="swatch-name">Surface</span><span class="swatch-hex">gradient</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#D4A85A"></div><span class="swatch-name">Goud 500</span><span class="swatch-hex">#D4A85A</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#E8C47A"></div><span class="swatch-name">Goud 300</span><span class="swatch-hex">#E8C47A</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#22314D"></div><span class="swatch-name">Navy 900</span><span class="swatch-hex">#22314D</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#4D7A63"></div><span class="swatch-name">Correct</span><span class="swatch-hex">#4D7A63</span></div>
+      <div class="swatch"><div class="swatch-block" style="background:#9B6464"></div><span class="swatch-name">Fout</span><span class="swatch-hex">#9B6464</span></div>
+    </div>
+  </section>
+
+  <!-- Typography -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Typografie</h2><span class="cat">Foundation</span></div>
+    <div class="type-scale">
+      <div class="type-row">
+        <div class="type-meta"><span class="type-role">Hero</span><span class="type-spec">Nunito · 900 · 3rem</span></div>
+        <span style="font-size:3rem;font-weight:900;color:var(--fg-primary);line-height:1.1;letter-spacing:-0.01em;">Sinterklaas Quiz</span>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-role">Heading 1</span><span class="type-spec">Nunito · 800 · 1.75rem</span></div>
+        <span style="font-size:1.75rem;font-weight:800;color:var(--fg-primary);letter-spacing:-0.01em;">Welkom terug!</span>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-role">Heading 2</span><span class="type-spec">Nunito · 800 · 1.3rem</span></div>
+        <span style="font-size:1.3rem;font-weight:800;color:var(--fg-primary);">Vraag 3 van 10</span>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-role">Body</span><span class="type-spec">Nunito · 600 · 0.9rem</span></div>
+        <span style="font-size:0.9rem;font-weight:600;color:var(--fg-secondary);line-height:1.6;">Doe mee met het Sinterklaas-trivia-spel en zie wie de meeste punten kan scoren.</span>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-role">Label</span><span class="type-spec">Nunito · 800 · 0.68rem · tracking</span></div>
+        <span style="font-size:0.68rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--fg-muted);">Spelers online</span>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><span class="type-role">Score</span><span class="type-spec">Nunito · 900 · tabular</span></div>
+        <span style="font-size:1.5rem;font-weight:900;color:var(--green-900);font-variant-numeric:tabular-nums;">1.240 pts</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Icons -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Lucide Icons</h2><span class="cat">Foundation</span></div>
+    <div style="background:var(--surface-bg);border-radius:var(--r-xl);padding:28px;box-shadow:var(--extrude-modal);">
+      <p style="font-size:0.75rem;font-weight:700;color:var(--fg-secondary);margin-bottom:20px;">strokeWidth 1.75 · size 22px</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        @for (cell of [
+          ['Speler', 'user'], ['E-mail', 'mail'], ['Wachtwoord', 'lock'], ['Zichtbaar', 'eye'],
+          ['Code', 'hash'], ['Score', 'trophy'], ['Spelers', 'users'], ['Timer', 'timer'],
+          ['Correct', 'check'], ['Fout', 'x'], ['Volgende', 'chevron-right'],
+          ['Uitloggen', 'log-out'], ['Instellingen', 'settings'], ['Starten', 'play'],
+          ['Spel', 'gamepad-2'], ['Favoriet', 'star']
+        ]; track $index) {
+          <div style="display:flex;flex-direction:column;align-items:center;gap:7px;background:rgba(255,252,242,0.65);border-radius:var(--r-md);padding:16px 14px;box-shadow:var(--input-inset);min-width:68px;">
+            @switch (cell[1]) {
+              @case ('user')         { <svg lucideUser          class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('mail')         { <svg lucideMail          class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('lock')         { <svg lucideLock          class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('eye')          { <svg lucideEye           class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('hash')         { <svg lucideHash          class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('trophy')       { <svg lucideTrophy        class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('users')        { <svg lucideUsers         class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('timer')        { <svg lucideTimer         class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('check')        { <svg lucideCheckCircle   class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('x')            { <svg lucideXCircle       class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('chevron-right'){ <svg lucideChevronRight  class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('log-out')      { <svg lucideLogOut        class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('settings')     { <svg lucideSettings      class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('play')         { <svg lucidePlay          class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('gamepad-2')    { <svg lucideGamepad2      class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+              @case ('star')         { <svg lucideStar          class="lucide" [size]="22" [strokeWidth]="1.75" style="color:var(--green-900)" /> }
+            }
+            <span style="font-size:0.6rem;font-weight:800;color:var(--fg-muted);text-align:center;letter-spacing:0.04em;">{{ cell[0] }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Shape & Shadow tokens -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Extrusion &amp; Inset</h2><span class="cat">Foundation</span></div>
+    <div class="three-col">
+      <div>
+        <span class="sub-label">Border radius</span>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;align-items:center;gap:14px;"><div style="width:64px;height:40px;background:var(--green-900);border-radius:var(--r-sm);box-shadow:0 4px 0 #19302E;"></div><span style="font-size:0.8rem;font-weight:700;color:var(--fg-secondary);">--r-sm · 14px</span></div>
+          <div style="display:flex;align-items:center;gap:14px;"><div style="width:64px;height:40px;background:var(--green-900);border-radius:var(--r-md);box-shadow:0 4px 0 #19302E;"></div><span style="font-size:0.8rem;font-weight:700;color:var(--fg-secondary);">--r-md · 22px</span></div>
+          <div style="display:flex;align-items:center;gap:14px;"><div style="width:64px;height:40px;background:var(--green-900);border-radius:var(--r-lg);box-shadow:0 5px 0 #19302E;"></div><span style="font-size:0.8rem;font-weight:700;color:var(--fg-secondary);">--r-lg · 32px</span></div>
+          <div style="display:flex;align-items:center;gap:14px;"><div style="width:64px;height:40px;background:var(--green-900);border-radius:var(--r-xl);box-shadow:0 6px 0 #19302E;"></div><span style="font-size:0.8rem;font-weight:700;color:var(--fg-secondary);">--r-xl · 44px</span></div>
+        </div>
+      </div>
+      <div>
+        <span class="sub-label">3D Extrusion</span>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div style="background:var(--surface-bg);border-radius:var(--r-md);padding:14px 18px;box-shadow:0 6px 0 rgba(138,102,54,0.5);">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--fg-secondary);">cream surface</span>
+          </div>
+          <div style="background:linear-gradient(to bottom,#3D6460,#2E4A47);border-radius:var(--r-md);padding:14px 18px;box-shadow:0 7px 0 #19302E;">
+            <span style="font-size:0.75rem;font-weight:800;color:#FAF6EE;">primary green</span>
+          </div>
+          <div style="background:linear-gradient(to bottom,#E8C47A,#D4A85A);border-radius:var(--r-md);padding:14px 18px;box-shadow:0 7px 0 rgba(130,82,10,0.58);">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--navy-900);">gold</span>
+          </div>
+          <div style="background:var(--surface-bg);border-radius:var(--r-md);padding:14px 18px;box-shadow:0 12px 0 rgba(142,106,56,0.44),0 28px 64px rgba(18,26,46,0.22);">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--fg-secondary);">modal card</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="sub-label">Inset (inputs)</span>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div style="background:rgba(255,252,242,0.65);border-radius:var(--r-pill);padding:14px 18px;box-shadow:var(--input-inset);">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--fg-secondary);">--input-inset</span>
+          </div>
+          <div style="background:rgba(255,252,242,0.65);border-radius:var(--r-pill);padding:14px 18px;box-shadow:var(--neu-in);">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--fg-secondary);">--neu-in (toggle)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Cards -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Modal Cards</h2><span class="cat">Containers</span></div>
+    <div class="modal-row">
+      <div class="modal-card sz-sm">
+        <div class="modal-tag">SM · 240px · popups</div>
+        <h3>Meedoen</h3>
+        <p>Voer je naam in om mee te spelen.</p>
+      </div>
+      <div class="modal-card sz-md">
+        <div class="modal-tag">MD · 320px · home / join</div>
+        <h3>Welkom terug!</h3>
+        <p>Log in om verder te gaan en je score bij te houden.</p>
+      </div>
+      <div class="modal-card sz-lg">
+        <div class="modal-tag">LG · 440px · game / admin</div>
+        <h3>Vraag 3</h3>
+        <p>Grotere modals voor het spel en de adminpagina. Ze nemen meer ruimte van het plein.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buttons -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Buttons</h2><span class="cat">Controls</span></div>
+    <div class="btn-grid">
+      <div class="btn-row"><span class="row-label">Primary</span>
+        <button class="btn btn-primary btn-sm">Klein</button>
+        <button class="btn btn-primary btn-md">Inloggen</button>
+        <button class="btn btn-primary btn-lg">Starten</button>
+        <button class="btn btn-primary btn-md" disabled>Disabled</button>
+      </div>
+      <div class="btn-row"><span class="row-label">Secondary</span>
+        <button class="btn btn-secondary btn-sm">Annuleren</button>
+        <button class="btn btn-secondary btn-md">Account aanmaken</button>
+        <button class="btn btn-secondary btn-md" disabled>Disabled</button>
+      </div>
+      <div class="btn-row"><span class="row-label">Gold</span>
+        <button class="btn btn-gold btn-md">Volgende vraag →</button>
+        <button class="btn btn-gold btn-lg">Spel starten</button>
+      </div>
+      <div class="btn-row"><span class="row-label">Ghost</span>
+        <button class="btn btn-ghost btn-md">Terug</button>
+        <button class="btn btn-ghost btn-md">Wachtwoord vergeten?</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Controls -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Form Controls</h2><span class="cat">Controls</span></div>
+    <div class="two-col">
+      <div class="inputs-stack">
+        <div class="input-group">
+          <label class="input-label">E-mailadres</label>
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideMail class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field" type="email" placeholder="naam@voorbeeld.nl">
+          </div>
+        </div>
+        <div class="input-group">
+          <label class="input-label">Wachtwoord</label>
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideLock class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field" [type]="showPassword() ? 'text' : 'password'" placeholder="Wachtwoord">
+            <button class="i-action" type="button" (click)="togglePassword()" aria-label="Toon wachtwoord">
+              @if (showPassword()) {
+                <svg lucideEyeOff class="lucide" [size]="16" [strokeWidth]="1.75" />
+              } @else {
+                <svg lucideEye class="lucide" [size]="16" [strokeWidth]="1.75" />
+              }
+            </button>
+          </div>
+        </div>
+        <div class="input-group">
+          <label class="input-label">Spelersnaam</label>
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideUser class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field error" type="text" value="a" placeholder="Jouw naam">
+          </div>
+          <span class="field-hint"><svg lucideAlertCircle class="lucide" [size]="12" [strokeWidth]="1.75" /> Naam moet minimaal 2 tekens bevatten.</span>
+        </div>
+        <div class="input-group">
+          <label class="input-label">Spelcode</label>
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideHash class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field" type="text" placeholder="SINT-1234" style="letter-spacing:0.08em;font-weight:800;">
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:0 2px;">
+          <label class="toggle-wrap" id="ds-toggle-wrap">
+            <div class="toggle-track"><div class="toggle-thumb"></div></div>
+            <span class="toggle-label">Onthoud mij</span>
+          </label>
+          <button class="btn btn-ghost btn-sm">Vergeten?</button>
+        </div>
+      </div>
+      <div>
+        <span class="sub-label">Input states</span>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideGamepad2 class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field" type="text" placeholder="Default" readonly>
+          </div>
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideGamepad2 class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field" type="text" value="Focus staat" style="box-shadow:inset 4px 4px 12px rgba(155,118,68,0.32),inset -3px -3px 8px rgba(255,253,242,0.88),0 0 0 3px rgba(46,74,71,0.18);">
+          </div>
+          <div class="input-wrap">
+            <span class="i-icon"><svg lucideGamepad2 class="lucide" [size]="16" [strokeWidth]="1.75" /></span>
+            <input class="field error" type="text" value="Fout staat">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Answer Options -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Antwoord Opties</h2><span class="cat">Game</span></div>
+    <div style="display:flex;flex-direction:column;gap:28px;">
+      <div>
+        <span class="sub-label">Default &amp; geselecteerd</span>
+        <div class="answer-grid">
+          <button class="answer-opt"><div class="answer-letter">A</div><span class="answer-text">Sinterklaas komt uit Spanje</span></button>
+          <button class="answer-opt"><div class="answer-letter">B</div><span class="answer-text">Hij rijdt op een paard</span></button>
+          <button class="answer-opt"><div class="answer-letter">C</div><span class="answer-text">Zijn verjaardag is 5 december</span></button>
+          <button class="answer-opt selected"><div class="answer-letter">D</div><span class="answer-text">Hij woont op een stoomboot</span></button>
+        </div>
+      </div>
+      <div>
+        <span class="sub-label">Na reveal — correct &amp; fout</span>
+        <div class="answer-grid">
+          <button class="answer-opt correct"><div class="answer-letter">A</div><span class="answer-text">Sinterklaas komt uit Spanje</span></button>
+          <button class="answer-opt wrong"><div class="answer-letter">B</div><span class="answer-text">Hij rijdt op een paard</span></button>
+          <button class="answer-opt" disabled><div class="answer-letter">C</div><span class="answer-text">Zijn verjaardag is 5 december</span></button>
+          <button class="answer-opt" disabled><div class="answer-letter">D</div><span class="answer-text">Hij woont op een stoomboot</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timer + Question -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Timer &amp; Vraagkaart</h2><span class="cat">Game</span></div>
+    <div class="two-col">
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div class="timer-wrap">
+          <div class="timer-header">
+            <span class="timer-heading">Tijd over</span>
+            <span class="timer-count" id="ds-timer-count">14</span>
+          </div>
+          <div class="timer-track"><div class="timer-fill safe" id="ds-timer-fill" style="width:70%"></div></div>
+        </div>
+        <div class="timer-wrap">
+          <div class="timer-header">
+            <span class="timer-heading">Tijd over</span>
+            <span class="timer-count urgent">4</span>
+          </div>
+          <div class="timer-track"><div class="timer-fill urgent" style="width:20%"></div></div>
+        </div>
+      </div>
+      <div class="question-card">
+        <p class="question-eyebrow">Vraag 3 van 10</p>
+        <p class="question-text">Welke stad in Spanje wordt traditioneel gezien als de woonplaats van Sinterklaas?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scorebord -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Scorebord</h2><span class="cat">Game</span></div>
+    <div class="two-col">
+      <div class="leaderboard">
+        <div class="score-row"><span class="score-rank r1">🥇</span><div class="score-avatar">J</div><span class="score-name">Jeroen</span><span class="score-pts">1.240</span></div>
+        <div class="score-row"><span class="score-rank r2">🥈</span><div class="score-avatar" style="background:var(--gold-500);color:var(--navy-900);box-shadow:0 4px 0 rgba(130,82,10,0.55);">S</div><span class="score-name">Sophie</span><span class="score-pts">1.100</span></div>
+        <div class="score-row"><span class="score-rank r3">🥉</span><div class="score-avatar" style="background:var(--navy-800);">M</div><span class="score-name">Maarten</span><span class="score-pts">980</span></div>
+        <div class="score-row"><span class="score-rank">4</span><div class="score-avatar" style="background:var(--green-600);">L</div><span class="score-name">Lisa</span><span class="score-pts">860</span></div>
+      </div>
+      <div>
+        <span class="sub-label" style="display:block;margin-bottom:12px;">Spelers online</span>
+        <div class="badge-wrap">
+          <div class="player-badge online"><div class="badge-avatar">J</div><span class="badge-name">Jeroen</span></div>
+          <div class="player-badge online"><div class="badge-avatar" style="background:var(--gold-500);color:var(--navy-900);box-shadow:0 3px 0 rgba(130,82,10,0.5);">S</div><span class="badge-name">Sophie</span></div>
+          <div class="player-badge online"><div class="badge-avatar" style="background:var(--navy-800);">M</div><span class="badge-name">Maarten</span></div>
+          <div class="player-badge"><div class="badge-avatar" style="background:var(--green-600);">L</div><span class="badge-name">Lisa</span></div>
+          <div class="player-badge"><div class="badge-avatar" style="background:var(--gold-300);color:var(--navy-900);box-shadow:0 3px 0 rgba(130,82,10,0.4);">R</div><span class="badge-name">Rosa</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Motion -->
+  <section class="section">
+    <div class="sec-head"><div class="sec-bar"></div><h2>Motion</h2><span class="cat">Animatie</span></div>
+    <div class="motion-stage">
+      <div class="motion-stage-bg"></div>
+      <div class="motion-card-wrap">
+        <div class="motion-card" id="ds-motion-card">
+          <h4 id="ds-motion-title">Pagina A</h4>
+          <p>Verschijnt vanuit links op het plein</p>
+          <button class="btn btn-primary btn-sm" id="ds-replay-btn">Volgende →</button>
+        </div>
+      </div>
+    </div>
+    <div class="motion-info">
+      <div>
+        <span class="sub-label" style="display:block;margin-bottom:10px;">Enter from left</span>
+        <div class="motion-code-block">
+          &#64;keyframes <strong>enter-left</strong> &#123;<br>
+          &nbsp;&nbsp;from &#123; opacity: 0;<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;translateX(<strong>-80px</strong>)<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;rotateY(<strong>14deg</strong>) &#125;<br>
+          &nbsp;&nbsp;to &nbsp;&#123; opacity: 1;<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;translateX(0) rotateY(0) &#125;<br>
+          &#125;
+        </div>
+      </div>
+      <div>
+        <span class="sub-label" style="display:block;margin-bottom:10px;">Exit to right</span>
+        <div class="motion-code-block">
+          &#64;keyframes <strong>exit-right</strong> &#123;<br>
+          &nbsp;&nbsp;from &#123; opacity: 1;<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;translateX(0) rotateY(0) &#125;<br>
+          &nbsp;&nbsp;to &nbsp;&#123; opacity: 0;<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;translateX(<strong>80px</strong>)<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;rotateY(<strong>-14deg</strong>) &#125;<br>
+          &#125;
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /catalog -->

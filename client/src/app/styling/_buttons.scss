@@ -1,0 +1,56 @@
+.btn {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  transition: transform var(--t-fast) var(--ease-spring), background var(--t-fast);
+
+  &:disabled { opacity: 0.42; cursor: not-allowed; }
+  &:focus-visible { outline: none; }
+}
+
+.btn-sm { padding:  8px 20px; }
+.btn-md { padding: 13px 30px; }
+.btn-lg { padding: 16px 44px; }
+
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-color);
+  box-shadow: var(--btn-primary-shadow);
+
+  &:hover, &:focus-visible { background: var(--btn-primary-bg-hover); }
+  &:active { box-shadow: var(--btn-primary-shadow-active); }
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-color);
+  box-shadow: var(--btn-secondary-shadow);
+
+  &:hover, &:focus-visible { background: var(--btn-secondary-bg-hover); }
+  &:active { box-shadow: var(--btn-secondary-shadow-active); }
+}
+
+.btn-gold {
+  background: linear-gradient(to bottom, var(--gold-300), var(--gold-500));
+  color: var(--navy-900);
+  box-shadow: var(--extrude-btn-gold);
+
+  &:hover:not(:disabled) { background: linear-gradient(to bottom, var(--gold-200), var(--gold-400)); }
+  &:active:not(:disabled) { transform: translateY(5px); box-shadow: var(--btn-gold-shadow-active); }
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--fg-secondary);
+  box-shadow: none;
+
+  &:hover:not(:disabled) { color: var(--green-900); background: var(--btn-ghost-bg-hover); }
+}
+
+.btn-seg {
+  display: flex;
+  gap: 8px;
+}

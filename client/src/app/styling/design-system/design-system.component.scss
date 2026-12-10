@@ -1,0 +1,200 @@
+// Make the design system page break out of the scene's flex centering
+app-design-system {
+  width: 100%;
+  min-height: 100dvh;
+  overflow-y: auto;
+  align-self: flex-start;
+  background: rgba(240, 232, 218, 0.97);
+}
+
+// Catalog-only styles — shared component styles live in app/styling/
+
+.catalog {
+  max-width: 920px;
+  margin: 0 auto;
+  padding-block: 64px 96px;
+}
+
+.section { margin-top: 64px; }
+
+.sec-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--green-900);
+  }
+
+  .cat {
+    margin-left: auto;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+    background: var(--surface-bg);
+    box-shadow: 0 3px 0 rgba(138, 102, 54, 0.38), 0 6px 16px rgba(18, 26, 46, 0.1);
+    padding: 4px 12px;
+    border-radius: var(--r-pill);
+  }
+}
+
+.sec-bar {
+  width: 5px;
+  height: 28px;
+  background: var(--gold-500);
+  border-radius: 3px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(212, 168, 90, 0.4);
+}
+
+// Catalog demo layout helpers
+
+.btn-grid { display: flex; flex-direction: column; gap: 18px; }
+.btn-row  { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+
+.row-label {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+// Colors section
+
+.swatches { display: flex; flex-wrap: wrap; gap: 20px; }
+
+.swatch {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.swatch-block {
+  width: 72px;
+  height: 56px;
+  border-radius: var(--r-sm);
+  box-shadow: 0 4px 0 rgba(18, 26, 46, 0.14), 0 8px 20px rgba(18, 26, 46, 0.1);
+}
+
+.swatch-name { font-size: 0.7rem; font-weight: 800; color: var(--fg-secondary); }
+.swatch-hex  { font-size: 0.65rem; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+
+// Typography section
+
+.type-scale { display: flex; flex-direction: column; }
+
+.type-row {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(165, 128, 78, 0.14);
+
+  &:last-child { border-bottom: none; }
+}
+
+.type-meta { min-width: 130px; flex-shrink: 0; }
+.type-role { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-muted); display: block; }
+.type-spec { font-size: 0.63rem; color: var(--fg-muted); opacity: 0.75; }
+
+// Scene preview (catalog demo of the stage)
+
+.scene-preview {
+  position: relative;
+  height: 540px;
+  background: var(--navy-900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 0;
+
+  .scene-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  &__label {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(30, 44, 72, 0.6);
+    color: var(--fg-on-dark);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: var(--r-pill);
+    backdrop-filter: blur(10px);
+    z-index: 3;
+  }
+}
+
+// Motion demo section
+
+.motion-stage {
+  min-height: 240px;
+  background: var(--navy-900);
+  border-radius: var(--r-xl);
+  box-shadow: var(--extrude-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.motion-stage-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 85%, rgba(46, 74, 71, 0.5) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 85%, rgba(212, 168, 90, 0.18) 0%, transparent 55%);
+}
+
+.motion-card-wrap { position: relative; z-index: 1; perspective: 1000px; }
+
+.motion-card {
+  background: var(--surface-bg);
+  border-radius: var(--r-lg);
+  padding: 24px 32px;
+  text-align: center;
+  box-shadow: var(--extrude-modal);
+
+  h4 { font-size: 1.1rem; font-weight: 800; color: var(--fg-primary); margin-bottom: 4px; }
+  p  { font-size: 0.8rem; color: var(--fg-muted); font-weight: 600; margin-bottom: 16px; }
+}
+
+.motion-info { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+
+.motion-code-block {
+  background: rgba(255, 252, 242, 0.65);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+  box-shadow: var(--input-inset);
+  font-family: 'Courier New', monospace;
+  font-size: 0.68rem;
+  color: var(--green-800);
+  line-height: 1.65;
+
+  strong { color: var(--green-900); font-weight: 900; }
+}
+
+@media (max-width: 640px) {
+  .motion-info { grid-template-columns: 1fr; }
+}

@@ -22,6 +22,13 @@ export const routes: Routes = [
     loadChildren: () => import('./pages/admin/admin.routes').then((m) => m.adminRoutes),
   },
   {
+    path: 'design-system',
+    loadComponent: () =>
+      import('./styling/design-system/design-system.component').then(
+        (m) => m.DesignSystemComponent,
+      ),
+  },
+  {
     path: '**',
     redirectTo: '',
   },

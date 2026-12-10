@@ -1,0 +1,72 @@
+.modal {
+  z-index: 1;
+  animation: enter-left var(--t-slow) var(--ease-spring) forwards;
+
+  &__content {
+    background: var(--surface-bg);
+    border-radius: var(--r-xl);
+    padding: 46px 32px 42px;
+    width: min(400px, 85vw);
+    box-shadow: var(--extrude-modal);
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+
+    h1, p { text-align: center; }
+
+    p {
+      font-weight: 600;
+      color: var(--fg-muted);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--green-900);
+      margin-bottom: 4px;
+      letter-spacing: -0.01em;
+    }
+  }
+
+  &__shadow {
+    z-index: -1;
+    width: min(400px, 85vw);
+    height: 12px;
+    position: relative;
+    bottom: 6px;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.75) 50%, rgba(0, 0, 0, 0) 70%);
+  }
+
+  &--sm {
+    .modal__content { width: min(280px, 85vw); padding: 32px 24px 28px; }
+    .modal__shadow  { width: min(280px, 85vw); }
+  }
+
+  &--lg {
+    .modal__content { width: min(480px, 90vw); padding: 50px 40px 46px; }
+    .modal__shadow  { width: min(480px, 90vw); }
+  }
+
+  &--xl {
+    .modal__content { width: min(580px, 95vw); padding: 56px 48px 52px; }
+    .modal__shadow  { width: min(580px, 95vw); }
+  }
+}
+
+/* Layout helpers used inside modals */
+
+.modal-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}

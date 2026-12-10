@@ -153,8 +153,11 @@ Use native CSS nesting to group a block's states, children, and modifiers togeth
 .option-button.correct .option-letter { ... }
 ```
 
-### Shared styles go in `styles.css`
-If a class is used in two or more components, define it in `client/src/styles.css`, not in the component files. Component CSS files then only contain overrides (e.g. a different font-size) and component-specific layout.
+### No inline styles
+Never use the `style` attribute on HTML elements. Put all styles in the appropriate (S)CSS partial under `client/src/app/styling/` or in a component's own stylesheet. The only exception is Angular property bindings that drive dynamic runtime values (e.g. `[style.width]="pct + '%'"` for a progress bar).
+
+### Shared styles go in `styles.scss`
+If a class is used in two or more components, define it in a partial under `client/src/app/styling/` (forwarded via `index.scss`), not in component files. Component stylesheets only contain overrides or layout that is specific to that one component.
 
 ## Coding Style guide
 Here is a link to the most recent Angular style guide https://angular.dev/style-guide

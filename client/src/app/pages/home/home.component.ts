@@ -2,12 +2,12 @@ import { Component, signal, inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { ReactiveFormsModule, FormGroup, FormControl, Validators } from '@angular/forms';
 import { GameStateService } from '../../shared/services/game-state.service';
+import { LucideUser, LucideHash } from '@lucide/angular';
 
 @Component({
   selector: 'app-home',
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, LucideUser, LucideHash],
   templateUrl: './home.component.html',
-  styleUrl: './home.component.css',
 })
 export class HomeComponent {
   private readonly router: Router = inject(Router);
