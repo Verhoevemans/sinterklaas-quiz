@@ -1,18 +1,15 @@
 <div class="modal">
   <div class="modal__content">
-
     <div>
       <h1>Sinterklaas Quiz</h1>
       <p>Test je kennis over Sinterklaas!</p>
     </div>
-
     @if (!showCreateForm() && !showJoinForm()) {
-      <div class="modal-stack">
+      <div class="modal__actions">
         <button class="btn btn-primary btn-md" (click)="showCreate()">Maak nieuw spel</button>
         <button class="btn btn-primary btn-md" (click)="showJoin()">Doe mee</button>
       </div>
     }
-
     @if (showCreateForm()) {
       <form [formGroup]="createGameForm" (ngSubmit)="createGame()">
         <div class="inputs-stack">
@@ -22,7 +19,7 @@
               <span class="icon-input__icon">
                 <svg lucideUser class="lucide" [size]="20" [strokeWidth]="2.75" />
               </span>
-              <input class="icon-input__input" type="text" formControlName="nickname" placeholder="Naam...">
+              <input class="icon-input__input" type="text" formControlName="nickname" placeholder="Naam">
             </div>
           </div>
           <div class="input-group">
@@ -41,7 +38,7 @@
             <span class="field-hint">{{ errorMessage() }}</span>
           }
         </div>
-        <div class="modal-actions">
+        <div class="modal__actions">
           <button type="submit" class="btn btn-primary btn-md" [disabled]="isLoading()">
             {{ isLoading() ? 'Bezig...' : 'Spel aanmaken' }}
           </button>
@@ -49,7 +46,6 @@
         </div>
       </form>
     }
-
     @if (showJoinForm()) {
       <form [formGroup]="joinGameForm" (ngSubmit)="joinGame()">
         <div class="inputs-stack">
@@ -69,14 +65,14 @@
               <span class="icon-input__icon">
                 <svg lucideUser class="lucide" [size]="20" [strokeWidth]="2.75" />
               </span>
-              <input class="icon-input__input" type="text" formControlName="nickname" placeholder="Naam...">
+              <input class="icon-input__input" type="text" formControlName="nickname" placeholder="Naam">
             </div>
           </div>
           @if (errorMessage()) {
             <span class="field-hint">{{ errorMessage() }}</span>
           }
         </div>
-        <div class="modal-actions">
+        <div class="modal__actions">
           <button type="submit" class="btn btn-primary btn-md" [disabled]="isLoading()">
             {{ isLoading() ? 'Bezig...' : 'Doe mee' }}
           </button>
@@ -84,7 +80,6 @@
         </div>
       </form>
     }
-
   </div>
   <div class="modal__shadow"></div>
 </div>

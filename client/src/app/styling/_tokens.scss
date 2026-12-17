@@ -11,7 +11,6 @@
   --extrude-modal:     inset 6px 6px 4px #faf4ec, inset -6px -6px 4px #b38a64;
   --extrude-btn-cream: 0 6px 0 rgba(138, 102, 54, 0.50);
   --extrude-btn-green: 0 7px 0 #19302E;
-  --extrude-btn-gold:  0 7px 0 rgba(130, 82, 10, 0.58);
 
   --green-900: #2E4A47;
   --green-800: #3D6460;
@@ -22,9 +21,9 @@
   --navy-900:  #22314D;
   --navy-800:  #2C3E5A;
 
-  --fg-primary:   var(--navy-900);
-  --fg-secondary: var(--green-600);
-  --fg-muted:     #7A8B82;
+  --fg-primary:   var(--green-900);
+  --fg-secondary: #786f62;
+  --fg-muted:     #786f62;
   --fg-on-dark:   #FAF6EE;
 
   --correct:    #4D7A63;
@@ -49,10 +48,6 @@
   --t-mid:  280ms;
   --t-slow: 480ms;
 
-  /* Gold palette extensions */
-  --gold-200: #EDCF8E;
-  --gold-400: #DEBA6C;
-
   /* Button — primary */
   --btn-primary-bg:            #3A4540;
   --btn-primary-bg-hover:      #496257;
@@ -67,9 +62,4 @@
   --btn-secondary-shadow:        inset 3px 2px 2px #FFE4C5, inset -2px -2px 3px #B88D5B, 0 2px 2px #B4A18C;
   --btn-secondary-shadow-active: inset 2px 2px 3px #B88D5B, inset -2px -2px 2px #EDDECD;
 
-  /* Button — gold */
-  --btn-gold-shadow-active: 0 2px 0 rgba(130, 82, 10, 0.58);
-
-  /* Button — ghost */
-  --btn-ghost-bg-hover: rgba(255, 252, 242, 0.5);
 }

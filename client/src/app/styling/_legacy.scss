@@ -63,22 +63,8 @@ h1, h2, h3 {
   &:hover { background: var(--color-primary); color: var(--color-white); }
 }
 
-// input[type='text'],
-// input[type='number'],
-// select {
-//   width: 100%;
-//   padding: var(--spacing-sm);
-//   border: 2px solid var(--color-border);
-//   border-radius: var(--border-radius);
-//   font-size: 1rem;
-//   transition: border-color 0.3s ease;
-//
-//   &:focus { outline: none; border-color: var(--color-primary); }
-// }
-
 label {
   display: block;
-  margin-bottom: var(--spacing-xs);
   font-weight: 600;
   color: var(--color-text);
 }

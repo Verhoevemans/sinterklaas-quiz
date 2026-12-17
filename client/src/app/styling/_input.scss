@@ -5,7 +5,8 @@ input {
   border: none;
   border-radius: 999px;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 800;
+  letter-spacing: 0.07em;
   padding: 13px 30px;
   box-shadow: inset 4px 4px 6px #b48a65, inset -3px -3px 4px #ffeeda;
 
@@ -27,8 +28,13 @@ input {
   }
 
   &__input {
-    padding-left: 50px;
+    padding-left: 60px;
     width: 100%;
+
+    &::placeholder {
+      font-weight: 600;
+      color: #b5aca4;
+    }
 
     &--code {
       letter-spacing: 0.08em;

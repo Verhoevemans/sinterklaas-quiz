@@ -1,8 +1,9 @@
 import { Component, signal, inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { ReactiveFormsModule, FormGroup, FormControl, Validators } from '@angular/forms';
-import { GameStateService } from '../../shared/services/game-state.service';
 import { LucideUser, LucideHash } from '@lucide/angular';
+
+import { GameStateService } from '../../shared/services/game-state.service';
 
 @Component({
   selector: 'app-home',

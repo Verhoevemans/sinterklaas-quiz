@@ -147,38 +147,6 @@
 .score-name { flex: 1; font-weight: 700; font-size: 0.9rem; color: var(--fg-primary); }
 .score-pts  { font-weight: 900; font-size: 0.95rem; color: var(--green-900); font-variant-numeric: tabular-nums; }
 
-.badge-wrap { display: flex; flex-wrap: wrap; gap: 10px; }
-
-.player-badge {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 5px 14px 5px 5px;
-  background: var(--surface-bg);
-  border-radius: var(--r-pill);
-  box-shadow: 0 4px 0 rgba(138, 102, 54, 0.32), 0 6px 16px rgba(18, 26, 46, 0.08);
-
-  &.online .badge-avatar {
-    box-shadow: 0 3px 0 #19302E, 0 0 0 2.5px var(--correct), 0 0 8px rgba(77, 122, 99, 0.4);
-  }
-}
-
-.badge-avatar {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--green-900);
-  color: #FAF6EE;
-  font-weight: 900;
-  font-size: 0.65rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 3px 0 #19302E;
-}
-
-.badge-name { font-size: 0.8rem; font-weight: 700; color: var(--fg-primary); }
-
 @media (max-width: 640px) {
   .answer-grid { grid-template-columns: 1fr; }
 }
